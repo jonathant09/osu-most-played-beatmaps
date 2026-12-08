@@ -1,0 +1,17 @@
+# Credentials: never share or commit these
+mostplayed.config
+client id.txt
+client secret.txt
+
+# jq downloaded by mostplayed.sh
+.tools/
+
+# Unfinished exports
+*.work
+*.work.tmp
+*.work.rows
+
+# Personal exports (mine and friends'), kept local only
+tangy/
+lee jung hyun/
+chushberry/
